@@ -1,0 +1,3 @@
+"""
+Core indexing components
+"""
